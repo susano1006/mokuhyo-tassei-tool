@@ -1,0 +1,5 @@
+openpyxl>=3.1
+xlwings>=0.30
+pywin32>=306
+pyinstaller>=6.0
+pytest>=8.0

@@ -1,0 +1,19 @@
+# 仮想環境・Python 本体
+.venv/
+.venv-x64/
+.python-x64/
+__pycache__/
+.pytest_cache/
+# ビルドの途中と出力（exe は Releases に置く）
+build/
+build-x64/
+dist/
+*.spec
+# 確認のときの出力と画面の写真
+確認用/*.jpg
+確認用/元データ/
+確認用/表_*/
+確認用/枠ありの確認*/
+*_backup_*.xlsx
+~$*
+確認用/お試し用_目標達成表.xlsx
